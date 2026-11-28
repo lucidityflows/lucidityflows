@@ -9,8 +9,8 @@ I design and build security-conscious software systems in regulated domains, wit
 ### Current Work
 
 **[Verichron](https://verichroninc.com) — [Verichron Inc.](https://github.com/verichroninc)**  
-*Founder & Lead Systems Architect (2025 – Present)*  
-Developing an offline-first, air-gapped iOS digital forensics workbench that examines logical iPhone backups on the user's own computer using deterministic parsers verified against public Apple restore archives, sealed custody chains, and explicit *Not Examined* boundary reporting.
+*Founder & Lead Systems Architect (Project initiated 2025; Verichron Inc. incorporated 2026)*  
+Developing an offline-first, air-gapped iOS digital forensics workbench that examines logical iPhone backups on the user's own computer using firmware-derived parsers validated against Apple restore artifacts, sealed custody chains, and explicit *Not Examined* boundary reporting.
 
 * **Technical Publications:**
   * [Verichron: Provenance With Privacy (White Paper)](https://verichroninc.com/white-paper)
@@ -29,14 +29,14 @@ Developing an offline-first, air-gapped iOS digital forensics workbench that exa
 
 ### Professional & Academic Background
 
-5+ years of professional software engineering experience building high-compliance SaaS, cryptographic key management interfaces, and data-intensive distributed systems across government, enterprise, and startup environments:
+5+ years of professional software engineering experience building high-compliance SaaS, cryptographic key-management interfaces, and data-intensive distributed systems across government, enterprise, and startup environments:
 
-* **Futurex** (*Sr. Frontend Engineer, Contract*) — Led React/TypeScript UI modernization and delivered high-compliance administrative interfaces for enterprise cryptographic key management.
-* **KNOWiNK** (*Software Engineer*) — Built and optimized TypeScript/NestJS multi-service backends for regulated election and government infrastructure; led a zero-downtime MongoDB-to-PostgreSQL schema migration and backfill.
-* **DoorCast** (*Sr. Software Engineer*) — Engineered executive KPI dashboards, operational reporting tools, and automated market data normalization pipelines.
-* **Tata Consultancy Services — Client: Apple** (*Software Engineer*) — Architected real-time QA telemetry dashboards and an executive launch-monitoring analytics platform tracking worldwide sales, payment flows, and project health.
-* **Texas Sports Academy** (*Sr. Software Engineer, Contract*) — Migrated conversational systems to a Retrieval-Augmented Generation (RAG) architecture and built automated CI evaluation pipelines.
-* **Education:** **B.S. in Computer Science, *Cum Laude*** — St. Edward's University (Austin, TX).
+* **Texas Sports Academy** (*Sr. Software Engineer, Contract · Jan 2026 – Mar 2026*) — Migrated a context-prompt SMS chatbot to a Retrieval-Augmented Generation (RAG) architecture, reducing token usage while increasing response accuracy, and built an automated regression evaluation suite integrated into the CI pipeline.
+* **Futurex** (*Sr. Frontend Engineer, Contract · Apr 2025 – Jul 2025*) — Led modernization of the core product UI from a legacy stack to React/TypeScript and delivered a high-compliance security dashboard for enterprise cryptographic key management.
+* **KNOWiNK** (*Software Engineer, Contract-to-Hire then Direct · Jan 2023 – Nov 2024*) — Reduced API latency by 15% in a TypeScript/NestJS multi-service backend via query and caching optimizations, and led a zero-downtime MongoDB-to-PostgreSQL migration (schema design, backfill, and cutover).
+* **DoorCast** (*Sr. Software Engineer, Contract-to-Hire then Direct · May 2023 – Aug 2024*) — Built executive KPI dashboards, operational reporting tools, and automated market-data scraping and normalization pipelines for a property management platform.
+* **Tata Consultancy Services — Client: Apple** (*Software Engineer, Contract · Aug 2020 – Feb 2023*) — Architected a real-time QA dashboard replacing manual spreadsheet reporting and engineered an executive "War-Room" big-data analytics platform monitoring worldwide sales, payment types, and project health during product launches.
+* **Education:** **B.S. in Computer Science, *Cum Laude*** (2020) — St. Edward's University (Austin, TX).
 
 ---
 
