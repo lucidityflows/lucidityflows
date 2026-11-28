@@ -10,7 +10,7 @@ I design and build security-conscious software systems in regulated domains, wit
 
 **[Verichron](https://verichroninc.com) — [Verichron Inc.](https://github.com/verichroninc)**  
 *Founder & Lead Systems Architect (Project initiated 2025; Verichron Inc. incorporated 2026)*  
-Developing an offline-first, air-gapped iOS digital forensics workbench that examines logical iPhone backups on the user's own computer using firmware-derived parsers validated against Apple restore artifacts, sealed custody chains, and explicit *Not Examined* boundary reporting.
+Developing an offline-by-design iOS digital forensics workbench (Rust execution engine, Tauri desktop application, and bundled local PostgreSQL case database) that examines logical iPhone backups on the user's own computer using firmware-derived parsers verified against Apple's hash-checked IPSW restore archives and compiled Core Data (`.mom`) models, dual-seal (`Seal 1` & `Seal 2`) SHA-256 manifests, and explicit *Not Examined* boundary reporting.
 
 * **Technical Publications:**
   * [Verichron: Provenance With Privacy (White Paper)](https://verichroninc.com/white-paper)
